@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/indexer-proxy/:path*",
+      "destination": "https://explorer.ritualfoundation.org/:path*"
+    }
+  ]
+}
